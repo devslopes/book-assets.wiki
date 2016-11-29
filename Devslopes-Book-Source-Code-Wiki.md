@@ -7,13 +7,17 @@
 # Section 2: Beginning iOS
 
 **[Chapter 1: Your First iOS App](https://github.com/devslopes/book-assets/tree/master/section-2-chapter-1-hello-world)**
+
 **[Chapter 2: UIStackView](https://github.com/devslopes/book-assets/tree/master/section-2-chapter-2-uistackview)**
+
 **[Chapter 3: Tipsy Tip Calculator App](https://github.com/devslopes/book-assets/tree/master/section-2-chapter-3-tipsy)**
+
 **[Chapter 6: Working with UIScrollView](https://github.com/devslopes/book-assets/tree/master/section-2-chapter-6-uiscrollview)**
 
 # Section 3: Next Step iOS
 
 **[Chapter 1: MyHood App](https://github.com/devslopes/book-assets/tree/master/section-3-chapter-1-myhood)**
+
 **[Chapter 3: AutoLayout Size Classes](https://github.com/devslopes/book-assets/tree/master/section-3-chapter-3-autolayout-size-classes)**
 
 # Section 4: App Design
