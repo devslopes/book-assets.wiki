@@ -25,5 +25,7 @@
 # Section 5: Intermediate iOS
 
 **[Chapter 1: In-App Purchases](https://github.com/devslopes/book-assets/tree/master/)**
+
 **[Chapter 5: Working with APIs: Simple Weather](https://github.com/devslopes/book-assets/tree/master/section-5-chapter-5-simple-weather)**
+
 **[Chapter 11: Touch ID](https://github.com/devslopes/book-assets/tree/master/section-5-chapter-11-touch-id)**
