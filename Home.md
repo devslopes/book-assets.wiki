@@ -20,6 +20,8 @@
 
 **[Chapter 3: AutoLayout Size Classes](https://github.com/devslopes/book-assets/tree/master/section-3-chapter-3-autolayout-size-classes)**
 
+**[Chapter 5: Working with Gestures: Tanstagram](https://github.com/devslopes/book-assets/tree/master/section-3-chapter-5-working-with-gestures-tanstagram)**
+
 # Section 4: App Design
 
 # Section 5: Intermediate iOS
