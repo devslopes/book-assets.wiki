@@ -18,6 +18,8 @@
 
 **[Chapter 1: MyHood App](https://github.com/devslopes/book-assets/tree/master/section-3-chapter-1-myhood)**
 
+**[Chapter 2: Park.ly Parking Spot Saver App](https://github.com/devslopes/book-assets/tree/master/section-3-chapter-2-parkly-parking-spot-saver)**
+
 **[Chapter 3: AutoLayout Size Classes](https://github.com/devslopes/book-assets/tree/master/section-3-chapter-3-autolayout-size-classes)**
 
 **[Chapter 5: Working with Gestures: Tanstagram](https://github.com/devslopes/book-assets/tree/master/section-3-chapter-5-working-with-gestures-tanstagram)**
