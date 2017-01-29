@@ -32,6 +32,8 @@
 
 **[Chapter 5: Working with APIs: Simple Weather](https://github.com/devslopes/book-assets/tree/master/section-5-chapter-5-simple-weather)**
 
+**[Chapter 6: DreamLister Core Data App](https://github.com/devslopes/book-assets/tree/master/section-5-chapter-6-dreamlister)**
+
 **[Chapter 10: Touch ID](https://github.com/devslopes/book-assets/tree/master/section-5-chapter-10-touch-id)**
 
 **[Chapter 11: Sprite Kit](https://github.com/devslopes/book-assets/tree/master/section-5-chapter-11-sprite-kit)**
