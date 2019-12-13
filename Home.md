@@ -22,6 +22,8 @@
 
 **[Chapter 21: SimpleWeather](https://github.com/devslopes/book-assets/tree/master/section-5-chapter-37-simple-weather)**
 
-**[Chapter 22: In-App Purchases](https://github.com/devslopes/book-assets/tree/master/section-5-chapter-35-in-app-purchases)**
+**[Chapter 22: Core Data - DreamLister App](https://github.com/devslopes/book-assets/tree/master/section-5-chapter-39-dreamlister)**
 
-**[Chapter 22: DreamLister Core Data App](https://github.com/devslopes/book-assets/tree/master/section-5-chapter-39-dreamlister)**
+**[Chapter 23: In-App Purchases](https://github.com/devslopes/book-assets/tree/master/section-5-chapter-35-in-app-purchases)**
+
+**[Chapter 2: iOS 13 Features](https://github.com/devslopes/book-assets/tree/master/section-5-chapter-35-in-app-purchases)**
