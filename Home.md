@@ -1,29 +1,37 @@
 # Welcome to the Devslopes Book Source Code Wiki!
 
-**You can find the project source code listed below with the associated with each chapter**
+**You can find the project source code associated with each Section/Chapter below**
 
-# Project Source Code
+# Section 2: Beginner iOS
 
-**[Chapter 13: Your First iOS App](https://github.com/devslopes/book-assets/tree/master/section-2-chapter-17-hello-world)**
+**[Chapter 17: Your First iOS App](https://github.com/devslopes/book-assets/tree/master/section-2-chapter-17-hello-world)**
 
-**[Chapter 14: UIStackView](https://github.com/devslopes/book-assets/tree/master/section-2-chapter-18-uistackview)**
+**[Chapter 18: UIStackView](https://github.com/devslopes/book-assets/tree/master/section-2-chapter-18-uistackview)**
 
-**[Chapter 15: Tipsy Tip Calculator App](https://github.com/devslopes/book-assets/tree/master/section-2-chapter-19-tipsy)**
+**[Chapter 19: Tipsy Tip Calculator App](https://github.com/devslopes/book-assets/tree/master/section-2-chapter-19-tipsy)**
 
-**[Chapter 16: UIScrollView & Paging](https://github.com/devslopes/book-assets/tree/master/section-2-chapter-20-uiscrollview)**
+**[Chapter 20: Working with UIScrollView](https://github.com/devslopes/book-assets/tree/master/section-2-chapter-20-uiscrollview)**
 
-**[Chapter 17: MyHood App](https://github.com/devslopes/book-assets/tree/master/section-3-chapter-21-myhood)**
+# Section 3: Next Step iOS
 
-**[Chapter 18: AutoLayout Size Classes](https://github.com/devslopes/book-assets/tree/master/section-3-chapter-23-autolayout-size-classes)**
+**[Chapter 21: MyHood App](https://github.com/devslopes/book-assets/tree/master/section-3-chapter-21-myhood)**
 
-**[Chapter 19: Working with Maps - Park.ly App](https://github.com/devslopes/book-assets/tree/master/section-3-chapter-22-parkly-parking-spot-saver)**
+**[Chapter 22: Park.ly Parking Spot Saver App](https://github.com/devslopes/book-assets/tree/master/section-3-chapter-22-parkly-parking-spot-saver)**
 
-**[Chapter 20: Working with Gestures: Tanstagram App](https://github.com/devslopes/book-assets/tree/master/section-3-chapter-24-working-with-gestures-tanstagram)**
+**[Chapter 23: AutoLayout Size Classes](https://github.com/devslopes/book-assets/tree/master/section-3-chapter-23-autolayout-size-classes)**
 
-**[Chapter 21: SimpleWeather](https://github.com/devslopes/book-assets/tree/master/section-5-chapter-37-simple-weather)**
+**[Chapter 24: Working with Gestures: Tanstagram](https://github.com/devslopes/book-assets/tree/master/section-3-chapter-24-working-with-gestures-tanstagram)**
 
-**[Chapter 22: Core Data - DreamLister App](https://github.com/devslopes/book-assets/tree/master/section-5-chapter-39-dreamlister)**
+# Section 4: App Design
 
-**[Chapter 23: In-App Purchases](https://github.com/devslopes/book-assets/tree/master/section-5-chapter-35-in-app-purchases)**
+# Section 5: Intermediate iOS
 
-**[Chapter 2: iOS 13 Features](https://github.com/devslopes/book-assets/tree/master/section-5-chapter-35-in-app-purchases)**
+**[Chapter 35: In-App Purchases](https://github.com/devslopes/book-assets/tree/master/section-5-chapter-35-in-app-purchases)**
+
+**[Chapter 37: Working with APIs: Simple Weather](https://github.com/devslopes/book-assets/tree/master/section-5-chapter-37-simple-weather)**
+
+**[Chapter 39: DreamLister Core Data App](https://github.com/devslopes/book-assets/tree/master/section-5-chapter-39-dreamlister)**
+
+**[Chapter 42: Touch ID](https://github.com/devslopes/book-assets/tree/master/section-5-chapter-42-touch-id)**
+
+**[Chapter 43: Sprite Kit](https://github.com/devslopes/book-assets/tree/master/section-5-chapter-43-sprite-kit)**
