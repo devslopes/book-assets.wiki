@@ -22,8 +22,6 @@
 
 **[Chapter 24: Working with Gestures: Tanstagram](https://github.com/devslopes/book-assets/tree/master/section-3-chapter-24-working-with-gestures-tanstagram)**
 
-# Section 4: App Design
-
 # Section 5: Intermediate iOS
 
 **[Chapter 35: In-App Purchases](https://github.com/devslopes/book-assets/tree/master/section-5-chapter-35-in-app-purchases)**
